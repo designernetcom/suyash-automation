@@ -96,9 +96,24 @@
                                     </ul> -->
                                 </li>
                                 <!-- about menu -->
-                                <li class="menu-item">
+                                <!-- <li class="menu-item">
                                     <a href="about.html">About</a>
                                     
+                                </li> -->
+                                <li class="menu-item">
+                                    <a href="#">About</a>
+                                    <ul class="mega-menu mega-grid">
+                                        <!-- <li>
+                                            <a href="#" class="title">Elements Layout</a> -->
+                                            <ul>
+                                                <li><a href="about.html">About Us</a></li>
+                                                <li><a href="certificate.html">Certificate</a></li>
+                                                <!-- <li><a href="uvcell.html">UV Cell</a></li>
+                                                <li><a href="damper.html">Damper</a></li> -->
+                                                <!-- <li><a href="elements-gsap.html">GSAP</a></li> -->
+                                            </ul>
+                                        <!-- </li> -->
+                                    </ul>
                                 </li>
                                 <!-- page menu -->
                                 <!-- <li class="menu-item">
@@ -145,9 +160,8 @@
                                         </li>
                                     </ul> -->
                                 <!-- </li> -->
-                                
                                 <!-- elements menu -->
-                                <li class="has-mega-menu menu-item">
+                                <li class=" menu-item">
                                     <a href="#">Our Products</a>
                                     <ul class="mega-menu mega-grid">
                                         <!-- <li>
@@ -162,11 +176,8 @@
                                         <!-- </li> -->
                                     </ul>
                                 </li>
+
                                 
-                                 <li class="menu-item">
-                                    <a href="ourcustomers.html">Our Customers</a>
-                                    
-                                </li>
 
                                 <!-- <li class="menu-item-has-children">
                                     <a href="javascript:void(0)">Blog</a>
@@ -179,6 +190,10 @@
                                         </li>
                                     </ul>
                                 </li> -->
+                                <li class="menu-item">
+                                    <a href="ourcustomers.html">Our Customers</a>
+                                    
+                                </li>
                                 <li class="menu-item">
                                     <a href="contact.html">Contact</a>
                                     
@@ -331,6 +346,7 @@
                         <h4 class="offcanvas-title-meta">Subscribe & Follow</h4>
                         <ul>
                             <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                            <li><a href="https://wa.me/919763507028" target="_blank"><i class="fab fa-whatsapp"></i></a></li>
                             <!-- <li><a href="#"><i class="fab fa-twitter"></i></a></li>
                             <li><a href="#"><i class="fab fa-youtube"></i></a></li> -->
                             <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
@@ -387,186 +403,265 @@
 }
        </style>
         <!-- contact form area start -->
+<!-- ================= CONTACT FORM SECTION ================= -->
 <section class="rs-contact-form-area rs-contact-seven">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-xl-8 col-lg-10">
-                <div class="rs-contact-form" style="margin-bottom: 30px; margin-top: 5px;">
-                    <h3 class="rs-contact-form-title">Get in Touch</h3>
-                    <p class="descrip">
-                        Reach out to Suyash Automation & Controls - we’re here to deliver precision, quality, and reliable solutions.
-                    </p>
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-xl-8 col-lg-10">
+        <div class="rs-contact-form" style="margin-bottom: 30px; margin-top: 5px;">
+          <h3 class="rs-contact-form-title">Get in Touch</h3>
+          <p class="descrip">
+            Reach out to Suyash Automation & Controls - we’re here to deliver precision, quality, and reliable solutions.
+          </p>
 
-                    <!-- ✅ Action points to PHP -->
-                    <form id="contact-form" action="contact_valid.php" method="POST">
-                        <div class="row g-5">
-                            <div class="col-md-4">
-                                <div class="rs-contact-input">
-                                    <input id="name" name="name" type="text" placeholder="Full Name" required>
-                                </div>
-                            </div>
-                            <div class="col-md-4">
-                                <div class="rs-contact-input">
-                                    <input id="email" name="email" type="email" placeholder="Email Address" required>
-                                </div>
-                            </div>
-                            <div class="col-md-4">
-                                <div class="rs-contact-input">
-                                    <input id="phone" name="phone" type="tel" placeholder="Phone Number" required pattern="[0-9]{10}">
-                                </div>
-                            </div>
-                            <div class="col-md-12">
-                                <div class="rs-contact-input">
-                                    <textarea id="message" name="message" placeholder="Write Your Message" required></textarea>
-                                </div>
-                            </div>
-                            <div class="col-md-12">
-                                <div class="rs-contact-btn">
-                                    <button type="submit" class="rs-btn has-theme-orange">Send Message</button>
-                                </div>
-                            </div>
-                        </div>
-                    </form>
-
-                    <!-- ✅ Messages -->
-                    <!-- <div id="form-messages"></div> -->
+          <form id="contact-form" method="POST">
+            <div class="row g-5">
+              <div class="col-md-4">
+                <div class="rs-contact-input">
+                  <input id="name" name="name" type="text" placeholder="Full Name" required>
                 </div>
+              </div>
+              <div class="col-md-4">
+                <div class="rs-contact-input">
+                  <input id="email" name="email" type="email" placeholder="Email Address" required>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="rs-contact-input">
+                  <input id="phone" name="phone" type="tel" placeholder="Phone Number" required pattern="[0-9]{10}">
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="rs-contact-input">
+                  <textarea id="message" name="message" placeholder="Write Your Message" required></textarea>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="rs-contact-btn">
+                  <button type="submit" id="btn_submit" class="rs-btn has-theme-orange">Send Message</button>
+                </div>
+              </div>
             </div>
+          </form>
+
         </div>
+      </div>
     </div>
+  </div>
 </section>
 
-<!-- ✅ jQuery -->
-<!-- ✅ jQuery -->
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<!-- ✅ SweetAlert2 -->
+<!-- ================== JAVASCRIPT ================== -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-<script type="text/javascript">
+<script>
 $(document).ready(function () {
-    $('#contact-form').submit(function (e) {
-        e.preventDefault();
+  $('#contact-form').submit(function (e) {
+    e.preventDefault();
 
-        var name = $('#name').val().trim();
-        var email = $('#email').val().trim();
-        var phone = $('#phone').val().trim();
-        var message = $('#message').val().trim();
+    let $btn = $('#btn_submit');
+    $btn.prop('disabled', true).text('Sending...');
 
-        var name_regex = /^[a-zA-Z\s]*$/;
-        var email_regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-        if (phone === "") {
-            Swal.fire({
-                icon: 'warning',
-                title: 'Missing Phone',
-                text: 'Please enter your phone number.',
-                timer: 2000,
-                showConfirmButton: false
-            });
-            $("#phone").focus();
-            return false;
+    $.ajax({
+      url: "contact_valid.php",
+      type: "POST",
+      data: new FormData(this),
+      contentType: false,
+      processData: false,
+      success: function (response) {
+        response = response.trim();
+        if (response === 'sent') {
+          Swal.fire({
+            icon: 'success',
+            title: 'Message Sent!',
+            text: 'Thank you for reaching out to us. We will get back to you soon.',
+            timer: 3000,
+            showConfirmButton: false
+          });
+          $('#contact-form')[0].reset();
+          $btn.text('Send Message');
+        } else {
+          Swal.fire({
+            icon: 'error',
+            title: 'Error',
+            text: response,
+            timer: 3000,
+            showConfirmButton: false
+          });
+          $btn.text('Retry');
         }
-
-        if (!name.match(name_regex) || name === "") {
-            Swal.fire({
-                icon: 'warning',
-                title: 'Invalid Name',
-                text: 'Please enter a valid name (letters and spaces only).',
-                timer: 2000,
-                showConfirmButton: false
-            });
-            $("#name").focus();
-            return false;
-        }
-
-        if (!email.match(email_regex) || email === "") {
-            Swal.fire({
-                icon: 'warning',
-                title: 'Invalid Email',
-                text: 'Please enter a valid email address.',
-                timer: 2000,
-                showConfirmButton: false
-            });
-            $("#email").focus();
-            return false;
-        }
-
-        if (message === "") {
-            Swal.fire({
-                icon: 'warning',
-                title: 'Empty Message',
-                text: 'Please enter your message.',
-                timer: 2000,
-                showConfirmButton: false
-            });
-            $("#message").focus();
-            return false;
-        }
-
-        // Change button text to "Sending..."
-        var submitBtn = $('#contact-form button[type=submit]');
-        var originalText = submitBtn.text();
-        submitBtn.prop('disabled', true).text('Sending...');
-
-        var form = $('#contact-form')[0];
-        var formData = new FormData(form);
-
-        $.ajax({
-            url: "contact_valid.php",
-            type: "POST",
-            data: formData,
-            contentType: false,
-            cache: false,
-            processData: false,
-            success: function (data) {
-                if (data === 'sent') {
-                    submitBtn.prop('disabled', false).text('Sent');
-                    Swal.fire({
-                        icon: 'success',
-                        title: 'Message Sent!',
-                        text: 'Thank you for reaching out to us.',
-                        timer: 3000,
-                        showConfirmButton: false
-                    });
-                    $("#contact-form").get(0).reset();
-                    setTimeout(function () {
-                        submitBtn.text(originalText);
-                    }, 3000);
-                } else {
-                    submitBtn.prop('disabled', false).text('Retry');
-                    Swal.fire({
-                        icon: 'error',
-                        title: 'Submission Failed',
-                        text: data,
-                        timer: 3000,
-                        showConfirmButton: false
-                    });
-                    setTimeout(function () {
-                        submitBtn.text(originalText);
-                    }, 3000);
-                }
-            },
-            error: function () {
-                submitBtn.prop('disabled', false).text('Retry');
-                Swal.fire({
-                    icon: 'error',
-                    title: 'Error',
-                    text: 'Something went wrong. Please try again.',
-                    timer: 3000,
-                    showConfirmButton: false
-                });
-                setTimeout(function () {
-                    submitBtn.text(originalText);
-                }, 3000);
-            }
+      },
+      error: function () {
+        Swal.fire({
+          icon: 'error',
+          title: 'Error',
+          text: 'Something went wrong. Please try again later.',
+          timer: 3000,
+          showConfirmButton: false
         });
-
-        return false;
+        $btn.text('Retry');
+      },
+      complete: function () {
+        $btn.prop('disabled', false);
+      }
     });
+  });
 });
 </script>
 
 
+<!-- ================== JAVASCRIPT ================== -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<script>
+$(document).ready(function () {
+  $('#contact-form').submit(function (e) {
+    e.preventDefault();
+
+    let $btn = $('#btn_submit');
+    $btn.prop('disabled', true).text('Sending...');
+
+    $.ajax({
+      url: "contact_valid.php",
+      type: "POST",
+      data: new FormData(this),
+      contentType: false,
+      processData: false,
+      success: function (response) {
+        response = response.trim();
+        if (response === 'sent') {
+          Swal.fire({
+            icon: 'success',
+            title: 'Message Sent!',
+            text: 'Thank you for reaching out to us. We will get back to you soon.',
+            timer: 3000,
+            showConfirmButton: false
+          });
+          $('#contact-form')[0].reset();
+          $btn.text('Send Message');
+        } else {
+          Swal.fire({
+            icon: 'error',
+            title: 'Error',
+            text: response,
+            timer: 3000,
+            showConfirmButton: false
+          });
+          $btn.text('Retry');
+        }
+      },
+      error: function () {
+        Swal.fire({
+          icon: 'error',
+          title: 'Error',
+          text: 'Something went wrong. Please try again later.',
+          timer: 3000,
+          showConfirmButton: false
+        });
+        $btn.text('Retry');
+      },
+      complete: function () {
+        $btn.prop('disabled', false);
+      }
+    });
+  });
+});
+</script>
+
+
+
+<style>
+    /* Container for the form */
+#myForm {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+/* Row with single-line input */
+.custom-input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* Full-width inputs/textarea */
+.custom-input-full {
+  margin-bottom: 15px;
+}
+
+/* Input & Textarea Styles */
+#myForm input,
+#myForm textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 5px;
+}
+
+/* Focus effect */
+#myForm input:focus,
+#myForm textarea:focus {
+  border-color: #d1142a; /* theme orange */
+  box-shadow: #d1142a;
+}
+
+/* Textarea height */
+#myForm textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Submit Button */
+.theme-btn.btn-style-five {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: #d1142a; /* theme orange */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover & Active effect */
+.theme-btn.btn-style-five:hover {
+  background-color: #d1142a;
+  transform: translateY(-2px);
+}
+
+.theme-btn.btn-style-five:active {
+  transform: translateY(0);
+}
+
+/* Error / Success Message */
+#check1 {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .custom-input-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+</style>
 
 <style>
 /* ✅ Optional styling for messages */
@@ -635,8 +730,8 @@ $(document).ready(function () {
                                         <ul>
                                             <li> <a href="index.html">Home</a> </li>
                                             <li><a href="about.html">About</a></li>
-                                            <!-- <li><a href="services.html">Services</a></li> -->
-                                            <li><a href="products.html">Products</a></li>
+                                            <li><a href="certificate.html">Certificate</a></li>
+                                            <li><a href="gascontroller.html">Our Products</a></li>
                                             <li><a href="ourcustomers.html">Our Customers</a></li>
                                             <li><a href="contact.html">Contact</a></li>
                                             <!-- <li><a href="#">Services</a></li>
@@ -685,6 +780,7 @@ $(document).ready(function () {
                                     <div class="rs-footer-widget-social">
                                         <div class="rs-theme-social has-theme-red">
                                             <a href="#"><i class="ri-facebook-fill"></i></a>
+                                            <a href="https://wa.me/919763507028" target="_blank"><i class="ri-whatsapp-line"></i></a>
                                             <a href="#"><i class="ri-linkedin-fill"></i></a>
                                             <a href="#"><i class="ri-instagram-line"></i></a>
                                         </div>
